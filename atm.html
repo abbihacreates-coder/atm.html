@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let balance = 5000;
+let pin = "1234";
+
+let userPin = prompt("Enter PIN:");
+
+if(userPin == pin){
+
+    let choice = prompt(
+        "1 Balance\n2 Deposit\n3 Withdraw"
+    );
+
+    if(choice == "1"){
+        alert(balance);
+    }
+
+    else if(choice == "2"){
+        let deposit = prompt("Deposit amount:");
+        balance = balance + Number(deposit);
+        alert(balance);
+    }
+
+    else if(choice == "3"){
+        let withdraw = prompt("Withdraw amount:");
+
+        if(withdraw <= balance){
+            balance = balance - withdraw;
+            alert(balance);
+        }
+        else{
+            alert("Not enough money");
+        }
+    }
+
+}
+else{
+    alert("Wrong PIN");
+}
+    </script>
+</body>
+</html>
